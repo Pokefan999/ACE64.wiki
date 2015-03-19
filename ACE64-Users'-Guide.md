@@ -50,9 +50,11 @@ What is the recommended fullscreen mode resolution setting?
 
 ## _Tips & Tricks_  
 How to use  MyGlide64 new ini options for specific game?  
+* xy_factorplus – fine tune xy scale factor, default is 100
+  * e.g. Evangelion, Perfect Dark, Quake II, Tarzan, V-Rally, VPW2, WWF games etc
 * ghq_ghirs – set to 1 for specific game to use hi-res texture pack
   * e.g. TSUMI TO BATSU, The Legend of Zelda, Super Mario, Mario Kart etc
-* anisotropic – set to 1 to fix moving texture
+* anisotropic – fix far plane moving texture, default is 1
   * e.g. 64 OHZUMOU2, Chameleon Twist2, Densha de Go, DUKE NUKEM ZERO HOUR, GOLDENEYE, ISS64, Quake 64, Perfect Dark, Syd2k USA etc
 * fbo – set to 1 to use framebuffer objects, replacing the global option
   * e.g. SuperRobotSpirits, Rally Challenge 2000 etc
