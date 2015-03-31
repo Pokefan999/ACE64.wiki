@@ -7,8 +7,12 @@
       MyROM_Properties.ini, MyGlide64.ini and ACE64Input.ini
 5.  For recommended customization, see below:
 
-Note:	v5.0.0 and higher uses new ACE64Core.ini and ACE64.cht
-	v7.0.0 and higher need an additional ACE64Aud.ini  
+Note:
+---
+* v5.0.0 and higher uses new ACE64Core.ini and ACE64.cht  
+* v7.0.0 and higher need an additional ACE64Aud.ini  
+* v9.6.0 and higher need an additional ACE64Emu.ini  
+
 ## _Initial Setup & Customization_  
 What are the recommended plugins and game settings for ACE64 v5.0.0 and higher?  
 * as included in the distribution package
@@ -83,6 +87,14 @@ How to use ACE64Aud.ini to customize audio settings?
     * VI/s may decrease slightly  
   * set buffersize < 0x2000 can help fix random hang and increase VI/s  
     * e.g. Re-Volt, Harvest Moon64, Dinosaur Hunter, All-Star Baseball games  
+
+How to use ACE64Emu.ini to customize core settings?
+* [**SIDMA**] section
+  * for ACE64 emu core and development purpose, and fine tune game
+* [**SIIO**] section
+  * for ACE64 emu core and development purpose, and fine tune game
+* [**GFXAUDIO**] section
+  * for ACE64 emu core and development purpose, and fine tune game
 * [**Update**] section  
   * setting game update to 1 helps to stabilize gfx ~ audio sync  
     * e.g. Paper Mario  
@@ -221,5 +233,5 @@ How does the Boxart feature works in ACE64?
 * use your rom filename as your boxart image name  
 * it will automatically matches and assign boxart image to rom  
 * if you want to use different boxart image using different name or from location  
-* right click & assign your preferred boxart for that rom and it will use it  
-* right click & remove assignment if you want emu to scan for available & matching boxart image for that rom again  
+  * right click & assign your preferred boxart for that rom and it will use it  
+  * right click & remove assignment if you want emu to scan for available & matching boxart image for that rom again  
